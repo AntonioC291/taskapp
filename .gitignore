@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+
+# Logs and test output
+*.log
+logs/
+coverage/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
