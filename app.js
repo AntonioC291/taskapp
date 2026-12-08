@@ -15,7 +15,7 @@ app.get('/', (req, res) => {
 
 // Health check used by the pipeline, PM2 users and uptime monitors
 app.get('/health', (req, res) => {
-  res.json({ status: 'ok', version, uptime: Math.round(process.uptime()) });
+  res.json({ status: 'up', version, uptime: Math.round(process.uptime()) });
 });
 
 app.get('/api/tasks', (req, res) => res.json(tasks));
