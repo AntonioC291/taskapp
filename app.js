@@ -10,7 +10,7 @@ const tasks = [];
 let nextId = 1;
 
 app.get('/', (req, res) => {
-  res.send(`<h1>TaskApp v${version}</h1><p>Deployed automatically with GitHub Actions.</p>`);
+  res.send(`<h1>TaskApp v${version}</h1><p>Version 1.1.0 released through the CI/CD pipeline by Nathan Celestine.</p>`);
 });
 
 // Health check used by the pipeline, PM2 users and uptime monitors
